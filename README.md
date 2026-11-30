@@ -25,9 +25,6 @@ npm run preview
 - Demo admin access is intentionally simulated; it has no real authentication or backend.
 - Sermon uploads are simulated in browser memory only. No files are sent to a server or persisted.
 
-## Before presenting
-Replace placeholder information and images with church-approved materials. Confirm the church's preferred name, location, service schedule, ministries, contact details, safeguarding/privacy requirements, image permissions and media publishing process.
-
 
 ## Monthly Word feature (demo)
 The homepage displays a sample Word for the Month section immediately after the hero. In `/admin`, choose **Monthly word** to edit the label, month, theme, Bible verse, scripture reference and reflection. Saving updates this browser's local storage and the homepage display. This is demo-only persistence; a production version needs a shared database and authenticated admin access.
