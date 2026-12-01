@@ -113,13 +113,3 @@ A production version would require backend services, secure authentication and a
 This project was built as a website concept and portfolio demonstration.
 
 ---
-
-## Author
-
-**Wangeci Kariuki**
-
-Software Developer building practical web applications and digital experiences.
-
-🌐 [Portfolio](https://wange-portfolio.pages.dev/)
-
-💻 [GitHub](https://github.com/WANGECIKARIUKI)
