@@ -1,48 +1,125 @@
-# ACK Trinity Church — website concept demo
 
-A frontend-only React/Vite concept for presentation and feedback. All church details, sermon entries, events, contact information and project figures are illustrative placeholders. Confirm all information and obtain approval before public use.
+# ACK Trinity Church Website
 
-## Requirements
-- Node.js 18.18+ (Node 20 LTS recommended)
+A modern, responsive church website concept designed for ACK Trinity Church, combining a welcoming digital experience with church-focused content and community information.
+
+🔗 **Live Demo:** https://ack-trinity-church-website.pages.dev/
+
+---
+
+## Overview
+
+ACK Trinity Church is a website concept created to demonstrate how a church can present its identity, share spiritual content, communicate with its congregation, and showcase community activities through a modern digital platform.
+
+The project focuses on clean design, accessibility, responsive layouts, and a user-friendly experience across desktop and mobile devices.
+
+## Features
+
+- Responsive website design for desktop and mobile
+- Church-focused homepage and welcome experience
+- Sermon and spiritual content presentation
+- Word of the Month section with scripture and reflection
+- Admin dashboard concept for managing monthly content
+- Simulated sermon upload functionality
+- Custom favicon and app icons
+- East African-inspired visual direction and imagery
+- Mobile-friendly navigation and layouts
+
+## Tech Stack
+
+- **Frontend:** React
+- **Build Tool:** Vite
+- **Languages:** JavaScript, HTML, CSS
+- **Deployment:** Cloudflare Pages
+
+## Demo
+
+Visit the live website:
+
+**[ACK Trinity Church Website](https://ack-trinity-church-website.pages.dev/)**
+
+The website includes a public-facing experience and a simulated admin concept.
+
+## Running Locally
+
+### Prerequisites
+
+- Node.js 18.18 or higher
 - npm
 
-## Run locally
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/WANGECIKARIUKI/ack-trinity-church-website.git
+```
+
+Navigate into the project directory:
+
+```bash
+cd ack-trinity-church-website
+```
+
+Install dependencies:
+
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
-Open the local URL printed by Vite (usually http://localhost:5173).
 
-## Production build
+Open the local URL provided by Vite, usually:
+
+```text
+http://localhost:5173
+```
+
+### Production Build
+
+To create a production build:
+
 ```bash
 npm run build
+```
+
+To preview the production build locally:
+
+```bash
 npm run preview
 ```
 
-## Demo access
-- Public site: `/`
-- Admin concept: `/admin`
-- Demo admin access is intentionally simulated; it has no real authentication or backend.
-- Sermon uploads are simulated in browser memory only. No files are sent to a server or persisted.
+## Demo Limitations
 
+This project is a frontend demonstration and does not currently include a production backend.
 
-## Monthly Word feature (demo)
-The homepage displays a sample Word for the Month section immediately after the hero. In `/admin`, choose **Monthly word** to edit the label, month, theme, Bible verse, scripture reference and reflection. Saving updates this browser's local storage and the homepage display. This is demo-only persistence; a production version needs a shared database and authenticated admin access.
+- Admin functionality is simulated.
+- There is no real authentication system.
+- Monthly Word content is saved locally in the browser.
+- Sermon uploads are simulated and are not uploaded to a server.
+- Church information, events, sermon entries, images, and other content are illustrative placeholders.
+- Original concept imagery is used and should be replaced with church-approved photographs before any official launch.
 
-Decorative arrow glyphs have been removed from navigation, links and calls to action.
+A production version would require backend services, secure authentication and authorization, a database, persistent file storage, and verified church content.
 
+## Project Status
 
-### Demo photography
-The project includes original illustrative East African church/community imagery in `public/images/`. These are concept visuals, not photographs of ACK Trinity members or facilities. Replace them with church-approved photographs before launch.
+**Completed — Website Demo**
 
+This project was built as a website concept and portfolio demonstration.
 
-Typography update: larger, more readable body text, navigation, buttons, labels, sermon and event details, and admin controls across desktop and mobile breakpoints.
+---
 
-Mobile refinement: welcome scripture is section 01 and the monthly reflection is section 02. The editorial labels are intentional; mobile spacing, verse line length, scripture references, and readable type sizes have been refined.
+## Author
 
-## Favicon and app icon
-The project includes a custom ACK Trinity-inspired favicon in `public/favicon.svg`, a 32px PNG fallback, and an Apple touch icon. The icon uses the site's forest-green, warm-ivory and clay palette, with a cross above an open Bible motif. `index.html` links these assets for browser tabs and supported mobile bookmarks.
+**Wangeci Kariuki**
 
+Software Developer building practical web applications and digital experiences.
 
-### ACK Trinity favicon
-The site uses the Option 3 Trinity Symbol favicon: terracotta background, gold interwoven Trinity knot, and a cream cross. Assets are in `public/`: `favicon.svg`, `favicon-32.png`, `favicon-48.png`, and `apple-touch-icon.png`. The browser theme colour is matched to the terracotta icon.
+🌐 [Portfolio](https://wange-portfolio.pages.dev/)
+
+💻 [GitHub](https://github.com/WANGECIKARIUKI)
